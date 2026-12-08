@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Catálogo do Atelier Criativo Anna Bornhausen: peças de crochê, bordado e pintura em madeira feitas à mão." />
+    <link rel="icon" href="data:," />
+    <title>Catálogo | Atelier Criativo Anna Bornhausen</title>
+    <script>document.documentElement.classList.add("js", "intro-visto");</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+    <body class="page-catalogo">
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <div class="scroll-thread" aria-hidden="true"><span></span></div>
+
+    <header class="site-header">
+      <div class="wrap nav">
+        <a class="nav-brand" href="index.html">Atelier Criativo<small>Anna Bornhausen</small></a>
+        <nav class="nav-links" aria-label="Navegação principal">
+          <a href="index.html#categorias">Categorias</a>
+          <a href="index.html#destaques">Destaques</a>
+          <a href="index.html#sobre">Sobre</a>
+          <a href="index.html#lancamento">Lançamento</a>
+        </nav>
+        <a class="btn btn-primary btn-sm nav-cta" href="catalogo.html" aria-current="page">Catálogo</a>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile">
+          <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
+          <span class="menu-btn__text">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="menu-mobile" id="menu-mobile" hidden>
+      <nav aria-label="Menu">
+        <a href="index.html">Início</a>
+        <a href="catalogo.html" aria-current="page">Catálogo</a>
+        <a href="index.html#sobre">Sobre</a>
+        <a href="index.html#lancamento">Lançamento</a>
+      </nav>
+      <p class="menu-mobile__foot">Abertura em 5 de janeiro de 2027</p>
+    </div>
+
+    <main id="conteudo">
+      <section class="page-hero">
+        <div class="wrap">
+          <span class="deco deco--sm-hide" data-speed="-0.3" data-rotate="50" style="--size: 88px; top: 10px; right: 4%; color: var(--accent);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -1s;"><use href="#i-novelo" /></svg></span></span>
+          <span class="deco deco--sm-hide" data-speed="-0.5" data-rotate="-70" style="--size: 52px; bottom: 0; right: 20%; color: var(--rose);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -3s;"><use href="#i-flor" /></svg></span></span>
+
+          <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Voltar para o início</a>
+          <h1 data-split="words">Catálogo</h1>
+          <p class="lead" data-anim="up">Aqui estão todas as minhas peças. Os valores eu divulgo no lançamento, em 5 de janeiro de 2027. Gostou de alguma? Abra a peça e me chame no WhatsApp.</p>
+        </div>
+      </section>
+
+      <section class="catalog" id="pecas" aria-label="Peças">
+        <div class="wrap">
+          <div class="catalog-bar" data-anim="up">
+            <div class="segmented" role="group" aria-label="Filtrar por categoria" id="filtros"></div>
+            <p class="catalog-count" id="catalog-count" aria-live="polite"></p>
+          </div>
+          <div class="grid grid--catalog" id="catalog-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <dialog class="modal" id="modal-peca" aria-labelledby="modal-titulo" data-lenis-prevent>
+      <div class="modal__inner">
+        <button class="modal__close" type="button" aria-label="Fechar"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-fechar" /></svg></button>
+        <figure class="modal__media"><img id="modal-img" src="img/logo-atelier.jpg" alt="" /></figure>
+        <div class="modal__body">
+          <p class="modal__cat" id="modal-cat"></p>
+          <h2 id="modal-titulo">Peça</h2>
+          <p class="modal__desc" id="modal-desc"></p>
+          <p class="modal__note">Divulgo o valor no lançamento, em 5 de janeiro de 2027.</p>
+          <a class="btn btn-wa" id="modal-wa" href="https://wa.me/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg>Tenho interesse</a>
+        </div>
+      </div>
+    </dialog>
+
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">Atelier Criativo<small>Anna Bornhausen</small></p>
+          <p class="footer-text">Crochê, bordado e pintura em madeira, tudo feito à mão por mim.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="index.html">Início</a>
+          <a href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/" data-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© <span data-ano>2026</span> Atelier Criativo Anna Bornhausen</p>
+      </div>
+    </footer>
+
+    <a class="wa-float" href="https://wa.me/" data-whatsapp target="_blank" rel="noopener" aria-label="Fale comigo pelo WhatsApp">
+      <span class="wa-float__label" aria-hidden="true">Fale comigo</span>
+      <span class="wa-float__icon"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg></span>
+    </a>
+
+    <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="i-novelo" viewBox="0 0 64 64">
+        <circle cx="30" cy="32" r="22" fill="currentColor" />
+        <g fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round">
+          <path d="M15 16c9 7 16 19 18 37" /><path d="M22 12c10 8 17 20 19 38" /><path d="M31 10c9 8 15 19 17 32" />
+          <path d="M10 25c7 6 12 16 13 27" /><path d="M42 15c-9 6-19 9-31 9" /><path d="M49 25c-11 7-24 11-37 11" />
+        </g>
+        <path d="M49 42c6 4 11 9 9 17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-flor" viewBox="0 0 64 64">
+        <g fill="currentColor">
+          <ellipse cx="32" cy="17" rx="9" ry="13" /><ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(72 32 32)" />
+          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(144 32 32)" /><ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(216 32 32)" />
+          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(288 32 32)" />
+        </g>
+        <circle cx="32" cy="32" r="7" fill="#f1cf7a" />
+      </symbol>
+      <symbol id="i-botao" viewBox="0 0 64 64">
+        <circle cx="32" cy="32" r="26" fill="currentColor" />
+        <circle cx="32" cy="32" r="19" fill="none" stroke="#000" stroke-opacity=".14" stroke-width="2" />
+        <g fill="#000" fill-opacity=".26"><circle cx="26" cy="26" r="3.6" /><circle cx="38" cy="26" r="3.6" /><circle cx="26" cy="38" r="3.6" /><circle cx="38" cy="38" r="3.6" /></g>
+      </symbol>
+      <symbol id="i-agulha" viewBox="0 0 96 64">
+        <path d="M10 58 L84 8" stroke="#b9b2a6" stroke-width="3.5" stroke-linecap="round" />
+        <ellipse cx="79" cy="11.5" rx="4.6" ry="1.8" transform="rotate(-34 79 11.5)" fill="#fff" stroke="#8d877c" stroke-width="1.4" />
+        <path d="M79 12 C 94 24, 60 40, 70 52 S 40 63, 28 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+      </symbol>
+      <symbol id="i-ramo" viewBox="0 0 64 64">
+        <path d="M14 58 C 24 40, 34 26, 52 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+        <g fill="currentColor">
+          <path d="M22 44c-10-2-14-10-12-16 8 2 13 8 12 16z" /><path d="M24 42c2-10 10-13 16-12-2 8-8 12-16 12z" />
+          <path d="M32 30c-9-3-11-11-9-16 7 3 11 9 9 16z" /><path d="M35 28c3-9 11-11 16-9-3 7-9 10-16 9z" />
+          <path d="M44 18c-6-4-7-10-4-13 5 3 7 8 4 13z" />
+        </g>
+      </symbol>
+      <symbol id="i-coracao" viewBox="0 0 64 64">
+        <path d="M32 56C8 40 4 26 10 17c6-9 18-8 22 2 4-10 16-11 22-2 6 9 2 23-22 39z" fill="currentColor" />
+        <path d="M32 56C8 40 4 26 10 17c6-9 18-8 22 2 4-10 16-11 22-2 6 9 2 23-22 39z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.2" stroke-dasharray="3.5 3.5" transform="translate(6.4 6.6) scale(.8)" />
+      </symbol>
+      <symbol id="i-bastidor" viewBox="0 0 64 64">
+        <rect x="28" y="3" width="8" height="9" rx="2" fill="#c99a5b" />
+        <circle cx="32" cy="35" r="24" fill="#fffaf0" stroke="#c99a5b" stroke-width="5" />
+        <path d="M32 50V36" stroke="#77875a" stroke-width="2" stroke-linecap="round" />
+        <path d="M32 44c-5 0-8-3-8-6 4 0 8 2 8 6zM32 42c4 0 7-3 7-6-4 0-7 2-7 6z" fill="#77875a" />
+        <g fill="currentColor"><circle cx="32" cy="26" r="4.5" /><circle cx="27" cy="30" r="4.5" /><circle cx="37" cy="30" r="4.5" /><circle cx="29" cy="35" r="4.5" /><circle cx="35" cy="35" r="4.5" /></g>
+        <circle cx="32" cy="31" r="3" fill="#f1cf7a" />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+      </symbol>
+      <symbol id="i-fechar" viewBox="0 0 24 24">
+        <path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+      </symbol>
+    </svg>
+
+    <script src="js/dados.js"></script>
+    <script src="js/vendor/gsap.min.js"></script>
+    <script src="js/vendor/ScrollTrigger.min.js"></script>
+    <script src="js/vendor/lenis.min.js"></script>
+    <script src="js/site.js"></script>
+  </body>
+</html>
