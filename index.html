@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
-    <meta name="description" content="Atelier Criativo Anna Bornhausen — crochê, bordado e pintura em madeira feitos à mão. Save the Date: lançamento em 05 de janeiro de 2027." />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="Atelier Criativo Anna Bornhausen: crochê, bordado e pintura em madeira feitos à mão. Abertura em 5 de janeiro de 2027." />
     <link rel="icon" href="data:," />
     <title>Atelier Criativo Anna Bornhausen</title>
     <script>
@@ -15,47 +15,32 @@
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Great+Vibes&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="css/estilo.css" />
   </head>
   <body>
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-    <!-- Abertura (aparece uma vez por visita) -->
     <div class="intro" aria-hidden="true">
       <div class="intro__inner">
-        <p class="intro__script">Atelier Criativo</p>
+        <p class="intro__title">Atelier <em>Criativo</em></p>
         <p class="intro__name">Anna Bornhausen</p>
         <span class="intro__thread"></span>
       </div>
     </div>
 
-    <!-- Linha de progresso da rolagem -->
     <div class="scroll-thread" aria-hidden="true"><span></span></div>
-
-    <div class="launch-bar">
-      <p class="sr-only">Save the Date: o atelier inicia suas atividades em 05 de janeiro de 2027</p>
-      <div class="ticker" aria-hidden="true">
-        <div class="ticker__track">
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-          <span class="ticker__item"><span class="script">Save the Date</span> O atelier inicia suas atividades em <strong>05 de janeiro de 2027</strong></span>
-        </div>
-      </div>
-    </div>
 
     <header class="site-header">
       <div class="wrap nav">
         <a class="nav-brand" href="#topo">Atelier Criativo<small>Anna Bornhausen</small></a>
         <nav class="nav-links" aria-label="Navegação principal">
           <a href="#categorias">Categorias</a>
-          <a href="#vitrine">Prévia</a>
+          <a href="#destaques">Destaques</a>
           <a href="#sobre">Sobre</a>
-          <a href="#save-the-date">Save the Date</a>
+          <a href="#lancamento">Lançamento</a>
         </nav>
+        <a class="btn btn-primary btn-sm nav-cta" href="catalogo.html">Catálogo</a>
         <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-mobile">
           <span class="menu-btn__lines" aria-hidden="true"><span></span><span></span></span>
           <span class="menu-btn__text">Menu</span>
@@ -65,59 +50,53 @@
 
     <div class="menu-mobile" id="menu-mobile" hidden>
       <nav aria-label="Menu">
+        <a href="catalogo.html">Catálogo</a>
         <a href="#categorias">Categorias</a>
-        <a href="#vitrine">Prévia</a>
+        <a href="#destaques">Destaques</a>
         <a href="#sobre">Sobre</a>
-        <a href="#save-the-date">Save the Date</a>
+        <a href="#lancamento">Lançamento</a>
       </nav>
-      <p class="menu-mobile__foot"><span class="script">Save the Date</span> 05 · 01 · 2027</p>
+      <p class="menu-mobile__foot">Abertura em 5 de janeiro de 2027</p>
     </div>
 
     <main id="conteudo">
+      <!-- Topo -->
       <section class="hero-section" id="topo" aria-label="Apresentação">
-        <span class="deco deco--sm-hide" data-speed="-0.4" data-rotate="70" style="--size: 34px; top: 9%; right: 4%; color: var(--gold);" aria-hidden="true"><span class="deco__in"><svg><use href="#i-estrela" /></svg></span></span>
-        <span class="deco deco--sm-hide" data-speed="-0.25" data-rotate="-30" style="--size: 30px; bottom: 7%; left: 49%; color: var(--rose);" aria-hidden="true"><span class="deco__in"><svg><use href="#i-coracao" /></svg></span></span>
-
         <div class="wrap hero">
+          <div class="hero-text">
+            <h1>Peças artesanais que <em>abraçam</em> a sua casa</h1>
+            <p class="lead">Crochê, bordado e pintura em madeira feitos à mão pela Anna, com tempo e carinho. O atelier abre em 5 de janeiro de 2027 e você já pode conhecer algumas peças.</p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="catalogo.html">Ver o catálogo <span aria-hidden="true">→</span></a>
+              <a class="btn btn-ghost" href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">Seguir no Instagram</a>
+            </div>
+
+            <div class="countdown" id="countdown" aria-label="Contagem regressiva para a abertura do atelier">
+              <div class="countdown__head">
+                <span class="live-dot" aria-hidden="true"></span>
+                <p class="countdown__title">Faltam para a abertura</p>
+              </div>
+              <div class="countdown__units">
+                <div class="cd-unit"><span class="cd-num" data-cd="dias">00</span><span class="cd-lbl">dias</span></div>
+                <div class="cd-unit"><span class="cd-num" data-cd="horas">00</span><span class="cd-lbl">horas</span></div>
+                <div class="cd-unit"><span class="cd-num" data-cd="min">00</span><span class="cd-lbl">minutos</span></div>
+                <div class="cd-unit cd-unit--sec"><span class="cd-num" data-cd="seg">00</span><span class="cd-lbl">segundos</span></div>
+              </div>
+            </div>
+          </div>
+
           <div class="hero-art">
             <div class="hero-logo" data-speed="0.1">
               <img src="img/logo-atelier.jpg" alt="Logomarca do Atelier Criativo Anna Bornhausen, com flores em aquarela em tons de rosa e marrom" width="899" height="900" fetchpriority="high" />
             </div>
-            <span class="deco" data-speed="-0.25" data-rotate="60" style="--size: 96px; top: -3%; left: -7%; color: var(--terra);" aria-hidden="true"><span class="deco__in" style="--delay: -1s;"><svg><use href="#i-novelo" /></svg></span></span>
-            <span class="deco" data-speed="-0.45" data-rotate="-80" style="--size: 60px; top: 5%; right: -4%; color: var(--rose);" aria-hidden="true"><span class="deco__in" style="--delay: -3s;"><svg><use href="#i-flor" /></svg></span></span>
-            <span class="deco" data-speed="-0.15" data-rotate="25" style="--size: 64px; top: 44%; left: -10%; color: var(--sage);" aria-hidden="true"><span class="deco__in" style="--delay: -2s;"><svg><use href="#i-ramo" /></svg></span></span>
-            <span class="deco" data-speed="-0.55" data-rotate="140" style="--size: 50px; bottom: 13%; right: -6%; color: var(--gold);" aria-hidden="true"><span class="deco__in" style="--delay: -4s;"><svg><use href="#i-botao" /></svg></span></span>
-            <span class="deco" data-speed="-0.3" data-rotate="-20" style="--size: 100px; bottom: -6%; left: 5%; color: var(--rose);" aria-hidden="true"><span class="deco__in" style="--delay: -5s;"><svg viewBox="0 0 96 64"><use href="#i-agulha" /></svg></span></span>
-          </div>
-
-          <div class="hero-text">
-            <p class="script-accent">Save the Date</p>
-            <h1>Peças artesanais que <em>abraçam</em> a sua casa</h1>
-            <p class="lead">Crochê, bordado e pintura em madeira feitos à mão, um ponto e uma pincelada por vez. Estamos preparando tudo com carinho para o lançamento — por enquanto, anote a data e espie um pouquinho do que vem aí.</p>
-            <div class="chips" aria-label="Categorias do atelier">
-              <span class="chip">Crochê &amp; amigurumi</span>
-              <span class="chip sage">Bordado</span>
-              <span class="chip">Pintura em madeira</span>
-            </div>
-            <div class="cta-row">
-              <a class="btn btn-primary" href="#save-the-date">Guardar a data</a>
-              <a class="btn btn-ghost" href="#vitrine">Ver a prévia</a>
-            </div>
-            <div class="countdown" aria-label="Contagem regressiva para o lançamento">
-              <h2>Falta pouco para o início das atividades</h2>
-              <p>O atelier inicia suas atividades no dia <strong>5 de janeiro de 2027</strong>, com atendimento online pelo Instagram e WhatsApp. Até lá, vale espiar a prévia das peças — os valores serão divulgados no lançamento.</p>
-              <div class="cd-grid">
-                <div class="cd-cell"><b id="cd-dias">–</b><span>dias</span></div>
-                <div class="cd-cell"><b id="cd-horas">–</b><span>horas</span></div>
-                <div class="cd-cell"><b id="cd-min">–</b><span>min</span></div>
-                <div class="cd-cell"><b id="cd-seg">–</b><span>seg</span></div>
-              </div>
-            </div>
+            <span class="deco" data-speed="-0.25" data-rotate="60" style="--size: 92px; top: -2%; left: -8%; color: var(--accent);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -1s;"><use href="#i-novelo" /></svg></span></span>
+            <span class="deco" data-speed="-0.45" data-rotate="-80" style="--size: 58px; top: 6%; right: -5%; color: var(--rose);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -3s;"><use href="#i-flor" /></svg></span></span>
+            <span class="deco" data-speed="-0.55" data-rotate="140" style="--size: 50px; bottom: 16%; right: -6%; color: var(--gold);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -4s;"><use href="#i-botao" /></svg></span></span>
+            <span class="deco" data-speed="-0.3" data-rotate="-20" style="--size: 100px; bottom: -6%; left: 4%; color: var(--rose);" aria-hidden="true"><span class="deco__in"><svg viewBox="0 0 96 64" style="--delay: -5s;"><use href="#i-agulha" /></svg></span></span>
           </div>
         </div>
       </section>
 
-      <!-- Linha de costura que se desenha com a rolagem -->
       <div class="stitch-line" aria-hidden="true">
         <div class="stitch-line__inner">
           <svg class="stitch-line__path" viewBox="0 0 1200 30" preserveAspectRatio="none"><path d="M0 15 C 100 0, 200 30, 300 15 S 500 0, 600 15 S 800 30, 900 15 S 1100 0, 1200 15" /></svg>
@@ -138,69 +117,56 @@
         </div>
       </div>
 
-      <section id="categorias">
+      <!-- Categorias -->
+      <section id="categorias" class="section">
         <div class="wrap">
-          <span class="deco deco--sm-hide" data-speed="-0.3" data-rotate="25" style="--size: 112px; top: -10px; right: 0; color: var(--rose);" aria-hidden="true"><span class="deco__in" style="--delay: -2s;"><svg><use href="#i-bastidor" /></svg></span></span>
-          <span class="deco" data-speed="-0.5" data-rotate="-120" style="--size: 40px; top: 30px; right: 38%; color: var(--sage);" aria-hidden="true"><span class="deco__in"><svg><use href="#i-botao" /></svg></span></span>
+          <span class="deco deco--sm-hide" data-speed="-0.3" data-rotate="25" style="--size: 104px; top: -6px; right: 0; color: var(--rose);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -2s;"><use href="#i-bastidor" /></svg></span></span>
 
           <div class="section-head">
-            <p class="script-accent" data-anim="write">três artes, um só atelier</p>
             <h2 class="title" data-split="words">Categorias</h2>
-            <p data-anim="up">Cada técnica tem seu tempo e seu cuidado. Toque em uma categoria para ver só as peças dela na prévia.</p>
+            <p data-anim="up">Cada técnica tem o seu tempo e o seu cuidado. Escolha uma para ver as peças no catálogo.</p>
           </div>
+
           <div class="cat-grid">
-            <article class="cat-card">
-              <div class="cat-media">
-                <img class="img-bandeja" src="img/bandeja-mandala-croche.jpg" alt="Bandeja redonda de crochê bege com fundo de mandala vazada e alças de couro" width="1100" height="1100" loading="lazy" decoding="async" />
-              </div>
+            <a class="cat-card" href="catalogo.html?categoria=croche">
+              <div class="cat-media"><img src="img/bandeja-mandala-croche.jpg" alt="Bandeja redonda de crochê bege com fundo de mandala vazada e alças de couro" width="1100" height="1100" loading="lazy" decoding="async" /></div>
               <div class="cat-body">
                 <h3>Crochê</h3>
-                <p>Amigurumis, bandejas e peças de decoração tecidas ponto a ponto. Perfeitas para presentear e para deixar a casa mais acolhedora.</p>
-                <button type="button" data-goto-filter="croche">Ver prévia de crochê <span aria-hidden="true">→</span></button>
+                <p>Amigurumis, bandejas e peças de decoração feitas ponto a ponto. Ótimas para presentear e para deixar a casa mais acolhedora.</p>
+                <span class="link-arrow">Ver peças de crochê <span aria-hidden="true">→</span></span>
               </div>
-            </article>
-            <article class="cat-card">
-              <div class="cat-media">
-                <img src="img/quadro-bordado-lavanda.jpg" alt="Quadro com buquê de lavanda bordado à mão em tons de lilás e rosa, em moldura prateada" width="1078" height="1078" loading="lazy" decoding="async" />
-              </div>
+            </a>
+            <a class="cat-card" href="catalogo.html?categoria=bordado">
+              <div class="cat-media"><img src="img/quadro-bordado-lavanda.jpg" alt="Quadro com buquê de lavanda bordado à mão em tons de lilás e rosa, em moldura prateada" width="1078" height="1078" loading="lazy" decoding="async" /></div>
               <div class="cat-body">
                 <h3>Bordado</h3>
-                <p>Quadros e peças bordadas à mão, com flores e detalhes delicados que transformam qualquer cantinho.</p>
-                <button type="button" data-goto-filter="bordado">Ver prévia de bordado <span aria-hidden="true">→</span></button>
+                <p>Quadros e peças bordadas à mão, com flores e detalhes delicados que deixam qualquer cantinho mais bonito.</p>
+                <span class="link-arrow">Ver peças de bordado <span aria-hidden="true">→</span></span>
               </div>
-            </article>
-            <article class="cat-card">
-              <div class="cat-media">
-                <img class="img-guirlanda" src="img/guirlanda-feliz-natal.jpg" alt="Guirlanda de porta em madeira pintada à mão com Papai Noel, rena e a frase Feliz Natal" width="822" height="1100" loading="lazy" decoding="async" />
-              </div>
+            </a>
+            <a class="cat-card" href="catalogo.html?categoria=madeira">
+              <div class="cat-media"><img src="img/guirlanda-feliz-natal.jpg" style="object-position: 50% 38%;" alt="Guirlanda de porta em madeira pintada à mão com Papai Noel, rena e a frase Feliz Natal" width="822" height="1100" loading="lazy" decoding="async" /></div>
               <div class="cat-body">
-                <h3>Pintura em Madeira</h3>
-                <p>Peças de madeira pintadas à mão: guirlandas, enfeites de porta e de mesa com colares, e temas de época, como o Natal.</p>
-                <button type="button" data-goto-filter="madeira">Ver prévia em madeira <span aria-hidden="true">→</span></button>
+                <h3>Pintura em madeira</h3>
+                <p>Guirlandas e enfeites de porta e de mesa pintados à mão, com temas de época como o Natal.</p>
+                <span class="link-arrow">Ver peças em madeira <span aria-hidden="true">→</span></span>
               </div>
-            </article>
+            </a>
           </div>
         </div>
       </section>
 
-      <section id="vitrine" class="band">
+      <!-- Destaques -->
+      <section id="destaques" class="section band">
         <div class="wrap">
-          <span class="deco deco--sm-hide" data-speed="-0.35" data-rotate="45" style="--size: 70px; top: 0; right: 2%; color: var(--terra);" aria-hidden="true"><span class="deco__in" style="--delay: -1.5s;"><svg><use href="#i-novelo" /></svg></span></span>
-          <span class="deco" data-speed="-0.6" data-rotate="-90" style="--size: 34px; top: 120px; right: 30%; color: var(--gold);" aria-hidden="true"><span class="deco__in" style="--delay: -3.5s;"><svg><use href="#i-estrela" /></svg></span></span>
-
-          <div class="section-head">
-            <p class="script-accent" data-anim="write">um gostinho do que vem aí</p>
-            <h2 class="title" data-split="words">Prévia das peças</h2>
-            <p data-anim="up">Algumas peças para você já ir conhecendo o trabalho da Anna. A vitrine completa, com valores e encomendas, chega no lançamento, em 05 de janeiro de 2027.</p>
+          <div class="section-head section-head--split">
+            <div>
+              <h2 class="title" data-split="words">Destaques</h2>
+              <p data-anim="up">Uma prévia do que vem por aí. Os valores serão divulgados no lançamento.</p>
+            </div>
+            <a class="btn btn-ghost" href="catalogo.html" data-anim="up">Ver catálogo completo <span aria-hidden="true">→</span></a>
           </div>
-          <div class="filters" role="group" aria-label="Filtrar peças por categoria" data-anim="up">
-            <button type="button" class="filter-btn" data-filter="todas" aria-pressed="true">Todas</button>
-            <button type="button" class="filter-btn" data-filter="croche" aria-pressed="false">Crochê</button>
-            <button type="button" class="filter-btn" data-filter="bordado" aria-pressed="false">Bordado</button>
-            <button type="button" class="filter-btn" data-filter="madeira" aria-pressed="false">Pintura em madeira</button>
-          </div>
-          <div class="grid" id="product-grid"></div>
-          <p class="gallery-note" data-anim="up">Esta é só uma prévia, sem valores por enquanto. No dia <strong>05 de janeiro de 2027</strong> o atelier inicia suas atividades e a coleção completa será apresentada no Instagram.</p>
+          <div class="grid" id="destaques-grid"></div>
         </div>
       </section>
 
@@ -208,98 +174,95 @@
         <div class="marquee marquee--outline" data-direction="right" data-marquee-speed="55">
           <div class="marquee__track">
             <div class="marquee__group">
-              <span>um ponto e uma pincelada por vez</span><svg><use href="#i-coracao" /></svg>
-              <span>Save the Date · 05.01.2027</span><svg><use href="#i-coracao" /></svg>
+              <span>Feito à mão, um ponto de cada vez</span><svg><use href="#i-coracao" /></svg>
+              <span>Abertura em 5 de janeiro</span><svg><use href="#i-coracao" /></svg>
             </div>
           </div>
         </div>
       </div>
 
-      <section id="sobre" class="band">
+      <!-- Sobre -->
+      <section id="sobre" class="section">
         <div class="wrap about">
           <div class="about-art">
             <div class="about-media">
               <img src="img/girafa-amigurumi.jpg" alt="Girafa amigurumi amarela com laço lilás, feita à mão, em frente à plaquinha de madeira do Atelier Criativo" width="945" height="946" loading="lazy" decoding="async" />
             </div>
-            <span class="deco" data-speed="-0.35" data-rotate="-35" style="--size: 70px; top: -4%; right: -5%; color: var(--sage);" aria-hidden="true"><span class="deco__in" style="--delay: -2.5s;"><svg><use href="#i-ramo" /></svg></span></span>
-            <span class="deco" data-speed="-0.55" data-rotate="40" style="--size: 46px; bottom: 6%; left: -5%; color: var(--terra);" aria-hidden="true"><span class="deco__in" style="--delay: -1s;"><svg><use href="#i-coracao" /></svg></span></span>
+            <span class="deco" data-speed="-0.35" data-rotate="-35" style="--size: 70px; top: -4%; right: -5%; color: var(--sage);" aria-hidden="true"><span class="deco__in"><svg style="--delay: -2.5s;"><use href="#i-ramo" /></svg></span></span>
           </div>
           <div>
-            <p class="script-accent" data-anim="write">sobre o atelier</p>
             <h2 class="title" data-split="words">Mãos que criam, peças que contam histórias</h2>
-            <p data-highlight>O <strong>Atelier Criativo Anna Bornhausen</strong> nasce do amor da Anna pelo trabalho manual: o crochê que vira amigurumi e decoração, o bordado que floresce em quadros delicados e a pintura que dá vida nova à madeira.</p>
-            <p data-highlight>Nenhuma peça é igual à outra — e é justamente esse o encanto. Cada peça é produzida no seu tempo, com escolha de cores e detalhes pensados com carinho. É artesanato de verdade, feito para durar e para ser presenteado com significado.</p>
+            <p data-highlight>O Atelier Criativo nasceu do amor da Anna pelo trabalho manual. No crochê ela faz amigurumis e peças de decoração, no bordado cria quadros cheios de flores e na pintura dá vida nova à madeira.</p>
+            <p data-highlight>Cada peça é feita no seu tempo, com cores e detalhes escolhidos com carinho. Por isso nenhuma é igual à outra. É artesanato de verdade, feito para durar e para ser presenteado.</p>
             <div class="cta-row" data-anim="up">
-              <a class="btn btn-primary" href="#vitrine">Ver a prévia das peças</a>
+              <a class="btn btn-primary" href="catalogo.html">Ver o catálogo <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </div>
       </section>
 
-      <section id="save-the-date">
+      <!-- Lançamento -->
+      <section id="lancamento" class="section">
         <div class="wrap">
           <div class="savedate">
-            <span class="deco deco--soft" data-speed="-0.3" data-rotate="30" style="--size: 46px; top: 14%; left: 7%;" aria-hidden="true"><span class="deco__in"><svg><use href="#i-coracao" /></svg></span></span>
-            <span class="deco deco--soft" data-speed="-0.5" data-rotate="-60" style="--size: 52px; top: 18%; right: 8%;" aria-hidden="true"><span class="deco__in" style="--delay: -2s;"><svg><use href="#i-flor" /></svg></span></span>
-            <span class="deco deco--soft deco--sm-hide" data-speed="-0.2" data-rotate="90" style="--size: 34px; bottom: 16%; left: 13%;" aria-hidden="true"><span class="deco__in" style="--delay: -4s;"><svg><use href="#i-estrela" /></svg></span></span>
-            <span class="deco deco--soft deco--sm-hide" data-speed="-0.4" data-rotate="-140" style="--size: 40px; bottom: 12%; right: 12%;" aria-hidden="true"><span class="deco__in" style="--delay: -3s;"><svg><use href="#i-botao" /></svg></span></span>
+            <span class="deco deco--soft" data-speed="-0.3" data-rotate="30" style="--size: 46px; top: 16%; left: 8%;" aria-hidden="true"><span class="deco__in"><svg><use href="#i-coracao" /></svg></span></span>
+            <span class="deco deco--soft" data-speed="-0.5" data-rotate="-60" style="--size: 52px; bottom: 16%; right: 9%;" aria-hidden="true"><span class="deco__in"><svg style="--delay: -2s;"><use href="#i-flor" /></svg></span></span>
 
-            <p class="script" data-anim="write">Save the Date</p>
-            <p class="date"><span class="dg"><span>05</span></span> · <span class="dg"><span>01</span></span> · <span class="dg"><span>2027</span></span></p>
-            <p data-anim="up">Anote na agenda: no dia 5 de janeiro de 2027 o Atelier Criativo Anna Bornhausen inicia suas atividades, com crochê, bordado e pintura em madeira — tudo online, pelo Instagram e WhatsApp. Até lá, acompanhe as novidades e a prévia das peças por aqui.</p>
+            <p class="savedate__kicker" data-anim="write">Save the Date</p>
+            <p class="date"><span class="dg"><span>05</span></span><span class="date-sep">/</span><span class="dg"><span>01</span></span><span class="date-sep">/</span><span class="dg"><span>2027</span></span></p>
+            <p class="savedate__text" data-anim="up">O atelier abre no dia 5 de janeiro de 2027, com atendimento online pelo Instagram e pelo WhatsApp. Siga o perfil para acompanhar as novidades até lá.</p>
             <div class="cta-row cta-center" data-anim="up">
-              <a class="btn" href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">Seguir no Instagram e não perder</a>
-              <a class="btn btn-wa" href="https://wa.me/" data-whatsapp target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg>Chamar no WhatsApp</a>
+              <a class="btn btn-light" href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">Seguir no Instagram</a>
+              <a class="btn btn-outline-light" href="https://wa.me/" data-whatsapp target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg>Chamar no WhatsApp</a>
             </div>
           </div>
         </div>
       </section>
     </main>
 
-    <footer>
-      <div class="wrap" data-anim="up">
-        <p class="fname">Atelier Criativo Anna Bornhausen</p>
-        <p>Crochê · Bordado · Pintura em madeira — feitos à mão</p>
-        <p>Save the Date · Lançamento em 05.01.2027 · Acompanhe pelo Instagram <a href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">@ateliercriativoannabornhausen</a></p>
+    <footer class="site-footer">
+      <div class="wrap footer-grid">
+        <div>
+          <p class="footer-brand">Atelier Criativo<small>Anna Bornhausen</small></p>
+          <p class="footer-text">Crochê, bordado e pintura em madeira feitos à mão.</p>
+        </div>
+        <nav class="footer-links" aria-label="Links do rodapé">
+          <a href="catalogo.html">Catálogo</a>
+          <a href="https://www.instagram.com/ateliercriativoannabornhausen/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://wa.me/" data-whatsapp target="_blank" rel="noopener">WhatsApp</a>
+        </nav>
+      </div>
+      <div class="wrap footer-bottom">
+        <p>© <span data-ano>2026</span> Atelier Criativo Anna Bornhausen</p>
       </div>
     </footer>
 
-    <!-- Botão flutuante do WhatsApp (o número fica em js/site.js) -->
-    <a class="wa-float" href="https://wa.me/" data-whatsapp target="_blank" rel="noopener" aria-label="Conversar com o Atelier pelo WhatsApp">
+    <a class="wa-float" href="https://wa.me/" data-whatsapp target="_blank" rel="noopener" aria-label="Conversar com a Anna pelo WhatsApp">
       <span class="wa-float__label" aria-hidden="true">Fale com a Anna</span>
       <span class="wa-float__icon"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg></span>
     </a>
 
-    <!-- Ícones e enfeites desenhados -->
     <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
       <symbol id="i-novelo" viewBox="0 0 64 64">
         <circle cx="30" cy="32" r="22" fill="currentColor" />
         <g fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.8" stroke-linecap="round">
-          <path d="M15 16c9 7 16 19 18 37" />
-          <path d="M22 12c10 8 17 20 19 38" />
-          <path d="M31 10c9 8 15 19 17 32" />
-          <path d="M10 25c7 6 12 16 13 27" />
-          <path d="M42 15c-9 6-19 9-31 9" />
-          <path d="M49 25c-11 7-24 11-37 11" />
+          <path d="M15 16c9 7 16 19 18 37" /><path d="M22 12c10 8 17 20 19 38" /><path d="M31 10c9 8 15 19 17 32" />
+          <path d="M10 25c7 6 12 16 13 27" /><path d="M42 15c-9 6-19 9-31 9" /><path d="M49 25c-11 7-24 11-37 11" />
         </g>
         <path d="M49 42c6 4 11 9 9 17" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
       </symbol>
       <symbol id="i-flor" viewBox="0 0 64 64">
         <g fill="currentColor">
-          <ellipse cx="32" cy="17" rx="9" ry="13" />
-          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(72 32 32)" />
-          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(144 32 32)" />
-          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(216 32 32)" />
+          <ellipse cx="32" cy="17" rx="9" ry="13" /><ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(72 32 32)" />
+          <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(144 32 32)" /><ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(216 32 32)" />
           <ellipse cx="32" cy="17" rx="9" ry="13" transform="rotate(288 32 32)" />
         </g>
-        <circle cx="32" cy="32" r="7" fill="#f2c46d" />
+        <circle cx="32" cy="32" r="7" fill="#f1cf7a" />
       </symbol>
       <symbol id="i-botao" viewBox="0 0 64 64">
         <circle cx="32" cy="32" r="26" fill="currentColor" />
-        <circle cx="32" cy="32" r="19" fill="none" stroke="#000" stroke-opacity=".16" stroke-width="2" />
-        <g fill="#000" fill-opacity=".28">
-          <circle cx="26" cy="26" r="3.6" /><circle cx="38" cy="26" r="3.6" /><circle cx="26" cy="38" r="3.6" /><circle cx="38" cy="38" r="3.6" />
-        </g>
+        <circle cx="32" cy="32" r="19" fill="none" stroke="#000" stroke-opacity=".14" stroke-width="2" />
+        <g fill="#000" fill-opacity=".26"><circle cx="26" cy="26" r="3.6" /><circle cx="38" cy="26" r="3.6" /><circle cx="26" cy="38" r="3.6" /><circle cx="38" cy="38" r="3.6" /></g>
       </symbol>
       <symbol id="i-agulha" viewBox="0 0 96 64">
         <path d="M10 58 L84 8" stroke="#b9b2a6" stroke-width="3.5" stroke-linecap="round" />
@@ -309,10 +272,8 @@
       <symbol id="i-ramo" viewBox="0 0 64 64">
         <path d="M14 58 C 24 40, 34 26, 52 8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
         <g fill="currentColor">
-          <path d="M22 44c-10-2-14-10-12-16 8 2 13 8 12 16z" />
-          <path d="M24 42c2-10 10-13 16-12-2 8-8 12-16 12z" />
-          <path d="M32 30c-9-3-11-11-9-16 7 3 11 9 9 16z" />
-          <path d="M35 28c3-9 11-11 16-9-3 7-9 10-16 9z" />
+          <path d="M22 44c-10-2-14-10-12-16 8 2 13 8 12 16z" /><path d="M24 42c2-10 10-13 16-12-2 8-8 12-16 12z" />
+          <path d="M32 30c-9-3-11-11-9-16 7 3 11 9 9 16z" /><path d="M35 28c3-9 11-11 16-9-3 7-9 10-16 9z" />
           <path d="M44 18c-6-4-7-10-4-13 5 3 7 8 4 13z" />
         </g>
       </symbol>
@@ -320,24 +281,20 @@
         <path d="M32 56C8 40 4 26 10 17c6-9 18-8 22 2 4-10 16-11 22-2 6 9 2 23-22 39z" fill="currentColor" />
         <path d="M32 56C8 40 4 26 10 17c6-9 18-8 22 2 4-10 16-11 22-2 6 9 2 23-22 39z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="2.2" stroke-dasharray="3.5 3.5" transform="translate(6.4 6.6) scale(.8)" />
       </symbol>
-      <symbol id="i-estrela" viewBox="0 0 64 64">
-        <path d="M32 6l7.6 17.5 19.1 1.8-14.4 12.6 4.2 18.7L32 46.9l-16.5 9.7 4.2-18.7L5.3 25.3l19.1-1.8z" fill="currentColor" />
-      </symbol>
       <symbol id="i-bastidor" viewBox="0 0 64 64">
         <rect x="28" y="3" width="8" height="9" rx="2" fill="#c99a5b" />
         <circle cx="32" cy="35" r="24" fill="#fffaf0" stroke="#c99a5b" stroke-width="5" />
-        <path d="M32 50V36" stroke="#67743f" stroke-width="2" stroke-linecap="round" />
-        <path d="M32 44c-5 0-8-3-8-6 4 0 8 2 8 6zM32 42c4 0 7-3 7-6-4 0-7 2-7 6z" fill="#67743f" />
-        <g fill="currentColor">
-          <circle cx="32" cy="26" r="4.5" /><circle cx="27" cy="30" r="4.5" /><circle cx="37" cy="30" r="4.5" /><circle cx="29" cy="35" r="4.5" /><circle cx="35" cy="35" r="4.5" />
-        </g>
-        <circle cx="32" cy="31" r="3" fill="#f2c46d" />
+        <path d="M32 50V36" stroke="#77875a" stroke-width="2" stroke-linecap="round" />
+        <path d="M32 44c-5 0-8-3-8-6 4 0 8 2 8 6zM32 42c4 0 7-3 7-6-4 0-7 2-7 6z" fill="#77875a" />
+        <g fill="currentColor"><circle cx="32" cy="26" r="4.5" /><circle cx="27" cy="30" r="4.5" /><circle cx="37" cy="30" r="4.5" /><circle cx="29" cy="35" r="4.5" /><circle cx="35" cy="35" r="4.5" /></g>
+        <circle cx="32" cy="31" r="3" fill="#f1cf7a" />
       </symbol>
       <symbol id="i-whatsapp" viewBox="0 0 24 24">
         <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
       </symbol>
     </svg>
 
+    <script src="js/dados.js"></script>
     <script src="js/vendor/gsap.min.js"></script>
     <script src="js/vendor/ScrollTrigger.min.js"></script>
     <script src="js/vendor/lenis.min.js"></script>
