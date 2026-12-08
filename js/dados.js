@@ -7,7 +7,7 @@ window.ATELIER = {
   config: {
     /* DDI + DDD + número, só dígitos */
     whatsapp: "554797497486",
-    mensagem: "Olá, Anna! Vi o site do Atelier Criativo e quero saber mais sobre as peças.",
+    mensagem: "Olá, Anna! Vi o seu site e quero saber mais sobre as peças.",
     abertura: "2027-01-05T09:00:00-03:00"
   },
 

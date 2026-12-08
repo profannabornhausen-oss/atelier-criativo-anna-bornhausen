@@ -293,7 +293,7 @@
     document.getElementById("modal-cat").textContent = CATEGORIAS[p.cat] || "";
     document.getElementById("modal-titulo").textContent = p.nome;
     document.getElementById("modal-desc").textContent = p.desc;
-    document.getElementById("modal-wa").href = waLink("Olá, Anna! Tenho interesse na peça " + p.nome + ", que vi no site do Atelier Criativo.");
+    document.getElementById("modal-wa").href = waLink("Olá, Anna! Tenho interesse na peça " + p.nome + ", que vi no seu site.");
 
     if (push) {
       const params = lerParams();
