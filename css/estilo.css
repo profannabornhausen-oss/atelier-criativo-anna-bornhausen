@@ -511,3 +511,9 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
 .modal__status--sob-encomenda { background: var(--accent-soft); color: var(--accent-deep); }
 .modal__status--peca-unica { background: var(--ink); color: var(--cream); }
 .modal__status:empty { display: none; }
+
+/* Como encomendar */
+.como-encomendar { text-align: center; }
+.como-encomendar .lead { max-width: 640px; margin-inline: auto; }
+.como-encomendar__figura { max-width: 720px; margin: 2rem auto; }
+.como-encomendar__figura img { width: 100%; height: auto; display: block; border-radius: 24px; box-shadow: 0 18px 48px rgba(42, 30, 23, .14); }
