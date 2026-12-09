@@ -9,6 +9,7 @@
   const DADOS = window.ATELIER || { config: {}, categorias: {}, produtos: [] };
   const CONFIG = DADOS.config || {};
   const CATEGORIAS = DADOS.categorias || {};
+  const STATUS = { "pronta-entrega": "Pronta entrega", "sob-encomenda": "Sob encomenda", "peca-unica": "Peça única" };
   const PECAS = (DADOS.produtos || []).filter(function (p) { return !p.oculto; });
 
   const root = document.documentElement;
@@ -168,6 +169,10 @@
     img.decoding = "async";
     if (p.pos) img.style.objectPosition = p.pos;
     fig.appendChild(img);
+    if (p.status && STATUS[p.status]) {
+      const selo = el("span", "card__badge card__badge--" + p.status, STATUS[p.status]);
+      fig.appendChild(selo);
+    }
 
     const body = el("div", "card__body");
     body.appendChild(el("p", "card__cat", CATEGORIAS[p.cat] || ""));
@@ -291,6 +296,11 @@
     img.alt = p.alt || p.nome;
     img.style.objectPosition = p.pos || "";
     document.getElementById("modal-cat").textContent = CATEGORIAS[p.cat] || "";
+    const modalStatus = document.getElementById("modal-status");
+    if (modalStatus) {
+      modalStatus.textContent = STATUS[p.status] || "";
+      modalStatus.className = "modal__status" + (p.status ? " modal__status--" + p.status : "");
+    }
     document.getElementById("modal-titulo").textContent = p.nome;
     document.getElementById("modal-desc").textContent = p.desc;
     document.getElementById("modal-wa").href = waLink("Olá, Anna! Tenho interesse na peça " + p.nome + ", que vi no seu site.");

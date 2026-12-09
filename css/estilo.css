@@ -489,3 +489,25 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
   .wa-float__icon svg { width: 30px; height: 30px; }
   .wa-float__label { display: none; }
 }
+
+/* ---------- Selo de disponibilidade da peça ---------- */
+.card__media { position: relative; }
+.card__badge {
+  position: absolute; top: 12px; left: 12px;
+  padding: 6px 12px; border-radius: 999px;
+  font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em;
+  background: var(--surface); color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+.card__badge--pronta-entrega { background: var(--sage-soft); color: #4c5a35; }
+.card__badge--sob-encomenda { background: var(--accent-soft); color: var(--accent-deep); }
+.card__badge--peca-unica { background: var(--ink); color: var(--cream); }
+.modal__status {
+  display: inline-block; margin: 0 0 8px; padding: 6px 12px;
+  border-radius: 999px; font-size: 0.85rem; font-weight: 700;
+  background: var(--bg-alt); color: var(--ink-soft);
+}
+.modal__status--pronta-entrega { background: var(--sage-soft); color: #4c5a35; }
+.modal__status--sob-encomenda { background: var(--accent-soft); color: var(--accent-deep); }
+.modal__status--peca-unica { background: var(--ink); color: var(--cream); }
+.modal__status:empty { display: none; }
