@@ -182,7 +182,10 @@
     const seta = el("span", null, "→");
     seta.setAttribute("aria-hidden", "true");
     link.appendChild(seta);
-    body.appendChild(link);
+    const foot = el("div", "card__foot");
+    if (p.preco) foot.appendChild(el("span", "card__preco", p.preco));
+    foot.appendChild(link);
+    body.appendChild(foot);
 
     a.appendChild(fig);
     a.appendChild(body);
@@ -209,6 +212,17 @@
       const card = cardPeca(p, "Ver detalhes");
       destaquesGrid.appendChild(card);
       destaqueCards.push(card);
+    });
+  }
+
+  /* ---------- Seção de Natal da página inicial ---------- */
+  const natalGrid = document.getElementById("natal-grid");
+  let natalCards = [];
+  if (natalGrid) {
+    PECAS.filter(function (p) { return p.natal; }).forEach(function (p) {
+      const card = cardPeca(p, "Ver detalhes");
+      natalGrid.appendChild(card);
+      natalCards.push(card);
     });
   }
 
@@ -303,7 +317,38 @@
     }
     document.getElementById("modal-titulo").textContent = p.nome;
     document.getElementById("modal-desc").textContent = p.desc;
-    document.getElementById("modal-wa").href = waLink("Olá, Anna! Tenho interesse na peça " + p.nome + ", que vi no seu site.");
+    const modalPreco = document.getElementById("modal-preco");
+    const modalNote = document.getElementById("modal-note");
+    if (modalPreco) {
+      modalPreco.textContent = p.preco || "";
+      modalPreco.hidden = !p.preco;
+    }
+    if (modalNote) modalNote.hidden = !!p.preco;
+    const thumbs = document.getElementById("modal-thumbs");
+    if (thumbs) {
+      thumbs.innerHTML = "";
+      const fotos = (p.imgs && p.imgs.length > 1) ? p.imgs : [];
+      fotos.forEach(function (src, i) {
+        const b = el("button", "modal__thumb");
+        b.type = "button";
+        b.setAttribute("aria-label", "Ver foto " + (i + 1) + " de " + p.nome);
+        b.setAttribute("aria-current", src === p.img ? "true" : "false");
+        const t = el("img");
+        t.src = src;
+        t.alt = "";
+        t.loading = "lazy";
+        t.decoding = "async";
+        b.appendChild(t);
+        b.addEventListener("click", function () {
+          img.src = src;
+          thumbs.querySelectorAll(".modal__thumb").forEach(function (x) {
+            x.setAttribute("aria-current", x === b ? "true" : "false");
+          });
+        });
+        thumbs.appendChild(b);
+      });
+    }
+    document.getElementById("modal-wa").href = waLink("Olá, Anna! Tenho interesse na peça " + p.nome + (p.preco ? " (" + p.preco + ")" : "") + ", que vi no seu site.");
 
     if (push) {
       const params = lerParams();
@@ -622,6 +667,7 @@
   }
 
   /* ----- Cartões de peças ----- */
+  revealCards(natalCards);
   revealCards(destaqueCards);
   catalogBatch = revealCards(catalogCards);
 
