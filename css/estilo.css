@@ -517,3 +517,22 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
 .como-encomendar .lead { max-width: 640px; margin-inline: auto; }
 .como-encomendar__figura { max-width: 720px; margin: 2rem auto; }
 .como-encomendar__figura img { width: 100%; height: auto; display: block; border-radius: 24px; box-shadow: 0 18px 48px rgba(42, 30, 23, .14); }
+
+/* ---------- Preço da peça e seção de Natal ---------- */
+.grid--natal { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 840px; margin-inline: auto; }
+.card__foot { margin-top: auto; padding-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.card .card__foot .link-arrow { margin-top: 0; padding-top: 0; }
+.grid .card__foot { align-self: end; }
+.card__preco { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--accent-deep); white-space: nowrap; }
+@media (max-width: 560px) {
+  .card__foot { padding-top: 6px; }
+  .card__preco { font-size: 1.05rem; }
+}
+.modal__preco { font-family: var(--font-display); font-size: 1.9rem; font-weight: 600; color: var(--accent-deep); margin: 2px 0 12px; }
+.modal__media { display: flex; flex-direction: column; }
+.modal__media > img { flex: 1; min-height: 0; }
+.modal__thumbs { display: flex; gap: 8px; padding: 10px; background: var(--bg-alt); }
+.modal__thumbs:empty { display: none; }
+.modal__thumb { width: 58px; height: 58px; flex: 0 0 auto; border-radius: 12px; overflow: hidden; border: 2px solid transparent; padding: 0; cursor: pointer; background: none; }
+.modal__thumb img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: auto; max-height: none; display: block; }
+.modal__thumb[aria-current="true"] { border-color: var(--accent); }

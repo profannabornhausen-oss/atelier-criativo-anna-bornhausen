@@ -21,6 +21,7 @@
       <div class="wrap nav">
         <a class="nav-brand" href="index.html">Atelier Criativo<small>Anna Bornhausen</small></a>
         <nav class="nav-links" aria-label="Navegação principal">
+          <a href="index.html#natal">Natal</a>
           <a href="index.html#categorias">Categorias</a>
           <a href="index.html#destaques">Destaques</a>
           <a href="index.html#sobre">Sobre</a>
@@ -38,6 +39,7 @@
       <nav aria-label="Menu">
         <a href="index.html">Início</a>
         <a href="catalogo.html" aria-current="page">Catálogo</a>
+        <a href="index.html#natal">Natal</a>
         <a href="index.html#sobre">Sobre</a>
         <a href="index.html#lancamento">Lançamento</a>
       </nav>
@@ -52,7 +54,7 @@
 
           <a class="back-link" href="index.html"><span aria-hidden="true">←</span> Voltar para o início</a>
           <h1 data-split="words">Catálogo</h1>
-          <p class="lead" data-anim="up">Aqui estão todas as minhas peças. Os valores eu divulgo no lançamento, em 5 de janeiro de 2027. Gostou de alguma? Abra a peça e me chame no WhatsApp.</p>
+          <p class="lead" data-anim="up">Aqui estão todas as minhas peças. As de Natal já estão com preço e pronta entrega; os demais valores eu divulgo no lançamento, em 5 de janeiro de 2027. Gostou de alguma? Abra a peça e me chame no WhatsApp.</p>
         </div>
       </section>
 
@@ -70,13 +72,14 @@
     <dialog class="modal" id="modal-peca" aria-labelledby="modal-titulo" data-lenis-prevent>
       <div class="modal__inner">
         <button class="modal__close" type="button" aria-label="Fechar"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-fechar" /></svg></button>
-        <figure class="modal__media"><img id="modal-img" src="img/logo-atelier.jpg" alt="" /></figure>
+        <figure class="modal__media"><img id="modal-img" src="img/logo-atelier.jpg" alt="" /><div class="modal__thumbs" id="modal-thumbs"></div></figure>
         <div class="modal__body">
           <p class="modal__cat" id="modal-cat"></p>
           <p class="modal__status" id="modal-status"></p>
           <h2 id="modal-titulo">Peça</h2>
           <p class="modal__desc" id="modal-desc"></p>
-          <p class="modal__note">Divulgo o valor no lançamento, em 5 de janeiro de 2027.</p>
+          <p class="modal__preco" id="modal-preco" hidden></p>
+          <p class="modal__note" id="modal-note">Divulgo o valor no lançamento, em 5 de janeiro de 2027.</p>
           <a class="btn btn-wa" id="modal-wa" href="https://wa.me/" target="_blank" rel="noopener"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-whatsapp" /></svg>Tenho interesse</a>
         </div>
       </div>

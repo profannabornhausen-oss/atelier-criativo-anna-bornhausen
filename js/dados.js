@@ -18,6 +18,9 @@ window.ATELIER = {
   },
 
   /* destaque: true faz a peça aparecer também na página inicial
+     natal: true faz a peça aparecer na seção de Natal da página inicial
+     preco: quando preenchido, o valor aparece no cartão e na janela da peça
+     imgs: fotos extras da peça, mostradas na janela de detalhes
      pos: ajuste do enquadramento da foto (horizontal vertical) */
   produtos: [
     { id: "bandeja", cat: "croche", status: "pronta-entrega", destaque: true,
@@ -71,6 +74,17 @@ window.ATELIER = {
       nome: "Colar de Porta Coração de Natal",
       desc: "Colar de porta com contas de madeira coloridas, coração pintado com boneco de neve e plaquinha Feliz Natal.",
       img: "img/enfeite-colar-de-natal.jpg",
-      alt: "Colar de porta com contas de madeira, coração verde com boneco de neve e plaquinhas escrito Feliz Natal" }
+      alt: "Colar de porta com contas de madeira, coração verde com boneco de neve e plaquinhas escrito Feliz Natal" },
+    { id: "ursinho-natal", cat: "croche", status: "pronta-entrega", natal: true, preco: "R$ 30,00",
+      nome: "Ursinho de Natal Amigurumi",
+      desc: "Ursinho em amigurumi com gorro de Papai Noel e macacãozinho vermelho. Pronto para presentear neste Natal.",
+      img: "img/ursinho-de-natal.jpg",
+      alt: "Ursinho amigurumi bege com gorro vermelho de Papai Noel e macacão vermelho, sentado sobre mesa branca" },
+    { id: "presepio", cat: "croche", status: "pronta-entrega", natal: true, preco: "R$ 200,00",
+      nome: "Presépio de Natal Amigurumi",
+      desc: "Conjunto com Maria, José, o Menino Jesus na manjedoura e a ovelhinha de cabelo enroscadinho. Um presépio feito à mão, ponto a ponto, para a sua casa ou para presentear.",
+      img: "img/presepio-1.jpg",
+      imgs: ["img/presepio-1.jpg", "img/presepio-2.jpg", "img/presepio-3.jpg", "img/presepio-4.jpg"],
+      alt: "Presépio em amigurumi com Maria, José, Menino Jesus na manjedoura e ovelhinha branca de lã enroladinha" }
   ]
 };
