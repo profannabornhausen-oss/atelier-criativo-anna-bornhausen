@@ -9,7 +9,7 @@
   const DADOS = window.ATELIER || { config: {}, categorias: {}, produtos: [] };
   const CONFIG = DADOS.config || {};
   const CATEGORIAS = DADOS.categorias || {};
-  const STATUS = { "pronta-entrega": "Pronta entrega", "sob-encomenda": "Sob encomenda", "peca-unica": "Peça única" };
+  const STATUS = { "pronta-entrega": "Pronta entrega", "sob-encomenda": "Sob encomenda", "peca-unica": "Peça única", "reservado": "Reservado" };
   const PECAS = (DADOS.produtos || []).filter(function (p) { return !p.oculto; });
 
   const root = document.documentElement;

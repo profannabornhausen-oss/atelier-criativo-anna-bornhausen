@@ -502,6 +502,7 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
 .card__badge--pronta-entrega { background: var(--sage-soft); color: #4c5a35; }
 .card__badge--sob-encomenda { background: var(--accent-soft); color: var(--accent-deep); }
 .card__badge--peca-unica { background: var(--ink); color: var(--cream); }
+.card__badge--reservado { background: var(--gold); color: var(--ink); }
 .modal__status {
   display: inline-block; margin: 0 0 8px; padding: 6px 12px;
   border-radius: 999px; font-size: 0.85rem; font-weight: 700;
@@ -510,6 +511,7 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
 .modal__status--pronta-entrega { background: var(--sage-soft); color: #4c5a35; }
 .modal__status--sob-encomenda { background: var(--accent-soft); color: var(--accent-deep); }
 .modal__status--peca-unica { background: var(--ink); color: var(--cream); }
+.modal__status--reservado { background: var(--gold); color: var(--ink); }
 .modal__status:empty { display: none; }
 
 /* Como encomendar */
