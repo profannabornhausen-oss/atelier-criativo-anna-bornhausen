@@ -29,6 +29,50 @@
   }
   document.querySelectorAll("[data-whatsapp]").forEach(function (a) { a.href = waLink(); });
 
+  /* ---------- Carrossel "Como encomendar" ---------- */
+  document.querySelectorAll("[data-passos]").forEach(function (carrossel) {
+    const trilho = carrossel.querySelector(".passos__trilho");
+    const slides = Array.prototype.slice.call(carrossel.querySelectorAll(".passos__slide"));
+    const pontosWrap = carrossel.querySelector("[data-passos-pontos]");
+    const contador = carrossel.querySelector("[data-passos-contador]");
+    if (!trilho || !slides.length) return;
+    let atual = 0;
+    const pontos = slides.map(function (_, i) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.className = "passos__ponto";
+      b.setAttribute("aria-label", "Ir para o passo " + (i + 1) + " de " + slides.length);
+      b.addEventListener("click", function () { ir(i); });
+      if (pontosWrap) pontosWrap.appendChild(b);
+      return b;
+    });
+    function ir(i) {
+      atual = (i + slides.length) % slides.length;
+      trilho.style.transform = "translateX(-" + atual * 100 + "%)";
+      slides.forEach(function (slide, j) { slide.setAttribute("aria-hidden", j === atual ? "false" : "true"); });
+      pontos.forEach(function (ponto, j) { ponto.setAttribute("aria-current", j === atual ? "true" : "false"); });
+      if (contador) contador.textContent = (atual + 1) + " de " + slides.length;
+    }
+    const antes = carrossel.querySelector("[data-passos-antes]");
+    const depois = carrossel.querySelector("[data-passos-depois]");
+    if (antes) antes.addEventListener("click", function () { ir(atual - 1); });
+    if (depois) depois.addEventListener("click", function () { ir(atual + 1); });
+    carrossel.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowLeft") { e.preventDefault(); ir(atual - 1); }
+      if (e.key === "ArrowRight") { e.preventDefault(); ir(atual + 1); }
+    });
+    let toqueX = null;
+    carrossel.addEventListener("pointerdown", function (e) { toqueX = e.clientX; });
+    carrossel.addEventListener("pointerup", function (e) {
+      if (toqueX === null) return;
+      const dx = e.clientX - toqueX;
+      toqueX = null;
+      if (Math.abs(dx) > 45) ir(atual + (dx < 0 ? 1 : -1));
+    });
+    carrossel.addEventListener("pointercancel", function () { toqueX = null; });
+    ir(0);
+  });
+
   /* ---------- Ano no rodapé ---------- */
   document.querySelectorAll("[data-ano]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
 
