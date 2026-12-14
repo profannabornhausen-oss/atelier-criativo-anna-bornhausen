@@ -33,10 +33,10 @@ window.ATELIER = {
       desc: "Girafinha em amigurumi com lacinho e golinha lilás. Um presente fofo para quarto de bebê e para quem ama bichinhos de crochê.",
       img: "img/girafa-amigurumi.jpg",
       alt: "Girafa amigurumi amarela com laço e gola lilás sobre tapetinho de crochê" },
-    { id: "urso", cat: "croche", status: "pronta-entrega", destaque: true,
+    { id: "urso", cat: "croche", status: "pronta-entrega", destaque: true, natal: true, preco: "R$ 94,90",
       nome: "Ursinho Natalino Amigurumi",
       desc: "Ursinho em amigurumi com suéter natalino e gorro de Papai Noel. Para decorar a casa ou presentear no fim de ano.",
-      img: "img/ursinho-natalino.jpg",
+      img: "img/ursinho-natalino-sueter.jpg",
       alt: "Urso amigurumi marrom com suéter branco, verde e vermelho e gorro de Papai Noel" },
     { id: "gnomos", cat: "croche", status: "reservado",
       nome: "Casal de Gnomos de Natal",
@@ -120,6 +120,11 @@ window.ATELIER = {
       nome: "Mini Papai Noel Gorro Verde",
       desc: "Mini Papai Noel em amigurumi, de óculos dourados, gorro verde clarinho e colete vermelho com botão de madeira. Pronto para decorar ou presentear neste Natal.",
       img: "img/mini-papai-noel-verde.jpg",
-      alt: "Mini Papai Noel amigurumi com barba branca, óculos dourados, gorro verde e colete vermelho com botão de madeira" }
+      alt: "Mini Papai Noel amigurumi com barba branca, óculos dourados, gorro verde e colete vermelho com botão de madeira" },
+    { id: "boneca-gorro-de-neve", cat: "croche", status: "pronta-entrega", natal: true, preco: "R$ 100,00",
+      nome: "Boneca de Gorro de Neve",
+      desc: "Bonequinha em amigurumi com gorro de boneco de neve e cachecol verde. Pronta para decorar ou presentear neste Natal.",
+      img: "img/boneca-gorro-de-neve.jpg",
+      alt: "Boneca amigurumi com gorro de boneco de neve, cabelo ruivo e cachecol verde sobre mesa de madeira" }
   ]
 };
