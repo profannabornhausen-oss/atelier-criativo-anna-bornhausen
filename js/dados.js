@@ -63,11 +63,11 @@ window.ATELIER = {
       desc: "Arvorezinha de madeira pintada de verde, com estrela no topo, laço xadrez e bonequinho de gengibre. Decoração rústica e cheia de afeto.",
       img: "img/arvore-de-natal-madeira.jpg", pos: "50% 40%",
       alt: "Árvore de Natal de madeira pintada de verde com estrela marrom, laço xadrez e bonequinho de gengibre" },
-    { id: "enfeite-mesa", cat: "madeira", status: "pronta-entrega",
+    { id: "enfeite-mesa", cat: "madeira", status: "pronta-entrega", natal: true, preco: "R$ 55,00",
       nome: "Enfeite de Mesa com Colar de Natal",
-      desc: "Colar de contas de madeira coloridas com coração pintado com boneco de neve e plaquinha Feliz Natal. Cada colar vira um enfeite cheio de aconchego.",
-      img: "img/enfeite-colar-de-natal.jpg", pos: "50% 45%",
-      alt: "Enfeites de mesa com colares de contas de madeira coloridas, coração verde com boneco de neve e plaquinhas escrito Feliz Natal" },
+      desc: "Colar de contas de madeira com coração verde pintado com a Sagrada Família e plaquinha Feliz Natal. Cada colar vira um enfeite cheio de aconchego para a mesa de Natal.",
+      img: "img/colar-mesa-natal.jpg", pos: "50% 45%",
+      alt: "Colar de mesa de Natal com contas de madeira, coração verde com a Sagrada Família e plaquinha escrito Feliz Natal" },
     /* Esta peça usa a mesma foto do enfeite de mesa. Quando tiver uma foto própria,
        troque o img e apague a linha "oculto: true". */
     { id: "colar-porta", cat: "madeira", status: "peca-unica", oculto: true,
@@ -125,6 +125,11 @@ window.ATELIER = {
       nome: "Boneca de Gorro de Neve",
       desc: "Bonequinha em amigurumi com gorro de boneco de neve e cachecol verde. Pronta para decorar ou presentear neste Natal.",
       img: "img/boneca-gorro-de-neve.jpg",
-      alt: "Boneca amigurumi com gorro de boneco de neve, cabelo ruivo e cachecol verde sobre mesa de madeira" }
+      alt: "Boneca amigurumi com gorro de boneco de neve, cabelo ruivo e cachecol verde sobre mesa de madeira" },
+    { id: "biscoito-gengibre", cat: "croche", status: "sob-encomenda", natal: true, preco: "R$ 70,00",
+      nome: "Bonequinho de Biscoito de Gengibre",
+      desc: "Bonequinho de biscoito em amigurumi, com chapéu de chef e gravata borboleta vermelha e verde. Feito ponto a ponto para decorar ou presentear neste Natal.",
+      img: "img/biscoito-gengibre.jpg",
+      alt: "Bonequinho de biscoito de gengibre em amigurumi com chapéu de chef branco e gravata borboleta vermelha e verde" }
   ]
 };
