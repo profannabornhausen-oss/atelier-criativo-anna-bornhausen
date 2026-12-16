@@ -15,3 +15,4 @@ Publicado com GitHub Pages em https://ateliercriativoanna.com.br
 - `img/`: fotos das peças e logomarca
 
 Links úteis: `catalogo.html?categoria=croche` abre o catálogo já filtrado (também `bordado` e `madeira`), e `catalogo.html?peca=girafa` abre direto a peça pelo `id` dela em `js/dados.js`.
+
