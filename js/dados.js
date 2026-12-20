@@ -38,7 +38,7 @@ window.ATELIER = {
       desc: "Ursinho em amigurumi com suéter natalino e gorro de Papai Noel. Para decorar a casa ou presentear no fim de ano.",
       img: "img/ursinho-natalino-sueter.jpg",
       alt: "Urso amigurumi marrom com suéter branco, verde e vermelho e gorro de Papai Noel" },
-    { id: "gnomos", cat: "croche", status: "reservado",
+    { id: "gnomos", cat: "croche", status: "sob-encomenda",
       nome: "Casal de Gnomos de Natal",
       desc: "Casal de gnomos em crochê, de gorro vermelho, com coração e botõezinhos de madeira. Um charme na decoração de Natal.",
       img: "img/gnomos-de-natal.jpg", pos: "60% 50%",
