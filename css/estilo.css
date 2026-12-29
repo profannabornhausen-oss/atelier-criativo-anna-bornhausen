@@ -293,7 +293,8 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
 }
 
 /* ---------- categorias ---------- */
-.cat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; position: relative; z-index: 3; }
+.cat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; position: relative; z-index: 3; }
+@media (max-width: 1150px) { .cat-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 900px) { .cat-grid { grid-template-columns: 1fr; } }
 .cat-card {
   display: flex; flex-direction: column; height: 100%;

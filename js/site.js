@@ -259,17 +259,6 @@
     });
   }
 
-  /* ---------- Seção de Natal da página inicial ---------- */
-  const natalGrid = document.getElementById("natal-grid");
-  let natalCards = [];
-  if (natalGrid) {
-    PECAS.filter(function (p) { return p.natal; }).forEach(function (p) {
-      const card = cardPeca(p, "Ver detalhes");
-      natalGrid.appendChild(card);
-      natalCards.push(card);
-    });
-  }
-
   /* ---------- Catálogo ---------- */
   const catalogGrid = document.getElementById("catalog-grid");
   let catalogCards = [];
@@ -291,7 +280,8 @@
 
   function renderCatalogo(filtro) {
     catalogGrid.innerHTML = "";
-    const lista = PECAS.filter(function (p) { return filtro === "todas" || p.cat === filtro; });
+    const lista = PECAS.filter(function (p) { return filtro === "todas" || p.cat === filtro; })
+      .sort(function (a, b) { return a.nome.localeCompare(b.nome, "pt-BR"); });
     const cards = lista.map(function (p) {
       const card = cardPeca(p, "Ver detalhes");
       catalogGrid.appendChild(card);
@@ -711,7 +701,6 @@
   }
 
   /* ----- Cartões de peças ----- */
-  revealCards(natalCards);
   revealCards(destaqueCards);
   catalogBatch = revealCards(catalogCards);
 
