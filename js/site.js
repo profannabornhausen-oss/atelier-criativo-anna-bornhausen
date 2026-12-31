@@ -289,6 +289,8 @@
     });
     const contador = document.getElementById("catalog-count");
     if (contador) contador.textContent = lista.length + (lista.length === 1 ? " peça" : " peças");
+    const introBordado = document.getElementById("intro-bordado");
+    if (introBordado) introBordado.hidden = filtro !== "bordado";
     return cards;
   }
 
