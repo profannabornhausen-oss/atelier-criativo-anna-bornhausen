@@ -431,6 +431,12 @@ h2.title { font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1.04; margin: 0 0
   .segmented { width: 100%; }
   .seg-btn { padding: 9px 14px; font-size: 0.9rem; }
 }
+.catalog-intro {
+  max-width: 44rem; margin: 0 0 28px; padding: 18px 22px;
+  background: var(--accent-soft); border: 1.5px dashed var(--rose); border-radius: var(--radius-sm);
+  color: var(--ink-soft); font-size: 1.05rem; line-height: 1.6;
+}
+.catalog-intro[hidden] { display: none; }
 .grid--catalog .card__desc { -webkit-line-clamp: 3; }
 
 /* janela de detalhe da peça */
